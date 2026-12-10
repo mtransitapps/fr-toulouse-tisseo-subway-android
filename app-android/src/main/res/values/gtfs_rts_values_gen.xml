@@ -5,7 +5,7 @@
     <string name="gtfs_rts_agency_id">1</string>
     <integer name="gtfs_rts_agency_type">1</integer>
     <string name="gtfs_rts_timezone">Europe/Paris</string>
-    <string name="gtfs_rts_color">E5056E</string>
+    <string name="gtfs_rts_color">E5007D</string>
     <string name="gtfs_rts_agency_id_cleanup_regex">^network:</string>
     <string name="gtfs_rts_route_id_cleanup_regex">^line:</string>
     <string name="gtfs_rts_stop_id_cleanup_regex">^stop_(area|point)</string>
